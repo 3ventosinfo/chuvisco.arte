@@ -1,0 +1,19 @@
+CHUVISCO.ARTE — SITE INICIAL
+
+Como visualizar:
+1. Extraia o arquivo ZIP para uma pasta.
+2. Abra o arquivo index.html em um navegador.
+3. Para publicar, envie index.html e a pasta assets/ para o serviço de hospedagem escolhido.
+
+Inclui:
+- Site responsivo em português
+- Identidade visual inicial e logotipo
+- As três fotos fornecidas
+- Links para Instagram e WhatsApp
+- Atalho de contato para consultar informações de PIX
+
+Contato usado: (13) 99719-5953
+Instagram: https://www.instagram.com/chuvisco.arte/
+
+Observação:
+O site não recebe pagamentos nem expõe uma chave PIX. O visitante é direcionado ao WhatsApp para solicitar os dados de pagamento. Antes de publicar, revise textos, fotos, preços, política de encomendas e informações comerciais.

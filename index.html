@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#244332">
+  <meta name="description" content="Chuvisco.arte — semijoias artesanais em macramê, pedras naturais e arte feita à mão.">
+  <title>chuvisco.arte | Arte que se entrelaça com a natureza</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--green:#244332;--deep:#172c22;--cream:#f7f0e4;--sand:#e9dcc7;--gold:#b58a3b;--red:#a73a2a;--ink:#282820}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.6}
+    a{color:inherit} .wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(247,240,228,.94);backdrop-filter:blur(12px);border-bottom:1px solid #d9ccb8}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px 0}
+    .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Playfair Display",serif;font-size:1.45rem;font-weight:700;color:var(--green)}
+    .brand img{width:52px;height:52px;object-fit:cover;border-radius:50%;mix-blend-mode:multiply}
+    nav{display:flex;gap:24px;align-items:center} nav a{text-decoration:none;font-size:.94rem;font-weight:600}
+    nav a:hover{color:var(--red)} .pill{display:inline-block;background:var(--green);color:white!important;padding:12px 18px;border-radius:999px;text-decoration:none;font-weight:700;transition:.2s}
+    .pill:hover{background:var(--red);transform:translateY(-2px)}
+    .hero{padding:64px 0 72px;background:radial-gradient(circle at 80% 20%,#e5d4b7 0,transparent 28%),linear-gradient(130deg,#f7f0e4,#efe3d0)}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:48px}
+    .eyebrow{text-transform:uppercase;letter-spacing:.18em;color:var(--red);font-size:.76rem;font-weight:700}
+    h1,h2,h3{font-family:"Playfair Display",serif;line-height:1.12} h1{font-size:clamp(2.8rem,5.7vw,5.1rem);color:var(--green);margin:14px 0 20px;letter-spacing:-.035em}
+    h1 em{font-weight:500;color:var(--gold)} .hero p{font-size:1.1rem;max-width:570px;color:#514c40}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.outline{border:1px solid var(--green);border-radius:999px;padding:11px 18px;text-decoration:none;font-weight:700}
+    .hero-image{position:relative}.hero-image img{width:100%;display:block;aspect-ratio:1/1;object-fit:cover;border-radius:48% 48% 18px 18px;box-shadow:16px 16px 0 var(--sand)}
+    .stamp{position:absolute;bottom:18px;left:-22px;background:var(--red);color:white;border-radius:50%;width:105px;height:105px;display:grid;place-items:center;text-align:center;font-size:.75rem;font-weight:700;line-height:1.25;transform:rotate(-10deg);border:4px solid var(--cream)}
+    section{padding:76px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 38px}.section-head h2{font-size:clamp(2rem,4vw,3.2rem);color:var(--green);margin:10px 0}.section-head p{color:#686052}
+    .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center}.about-photo img{width:100%;display:block;border-radius:14px;box-shadow:12px 12px 0 var(--sand)}.about-copy h2{font-size:2.6rem;color:var(--green);margin:0 0 18px}.about-copy p{color:#5d574b}
+    .values{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.values span{border:1px solid #d5c5aa;border-radius:999px;padding:7px 12px;color:var(--green);font-size:.88rem;font-weight:600}
+    .gallery{background:#efe4d2}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{background:#fffaf1;border-radius:16px;overflow:hidden;box-shadow:0 8px 28px #352a1710}.card img{width:100%;height:300px;object-fit:cover;display:block;transition:transform .4s}.card:hover img{transform:scale(1.04)}.card-copy{padding:18px 20px 22px}.card h3{color:var(--green);font-size:1.35rem;margin:0 0 7px}.card p{font-size:.94rem;color:#6a6255;margin:0}
+    .quote{background:var(--green);color:var(--cream);text-align:center;padding:68px 0}.quote blockquote{font-family:"Playfair Display",serif;font-size:clamp(1.7rem,3.5vw,2.8rem);max-width:850px;margin:0 auto}.quote p{color:#d9c8a9;margin:18px 0 0}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}.contact h2{font-size:2.7rem;color:var(--green);margin:0 0 16px}.contact p{color:#625a4e}.contact-links{display:grid;gap:12px;margin-top:24px}.contact-link{display:flex;align-items:center;gap:12px;background:#fffaf1;border:1px solid #e4d8c4;padding:15px 17px;border-radius:12px;text-decoration:none;font-weight:700}.contact-link b{display:grid;place-items:center;background:var(--sand);color:var(--green);width:40px;height:40px;border-radius:50%;flex-shrink:0}
+    .note{background:#efe4d2;border-radius:16px;padding:28px}.note h3{color:var(--green);font-size:1.5rem;margin-top:0}.note p{font-size:.95rem}
+    footer{background:var(--deep);color:#f7f0e4;padding:28px 0}.footer-row{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.footer-brand{font-family:"Playfair Display",serif;font-size:1.3rem}.footer-small{font-size:.85rem;color:#d4c7b1}
+    .social{color:#e5c887}
+    @media(max-width:780px){.nav{align-items:flex-start}.brand{font-size:1.2rem}.brand img{width:42px;height:42px}nav{gap:10px;flex-wrap:wrap;justify-content:flex-end}nav a{font-size:.82rem}.nav .pill{padding:8px 12px}.hero{padding:42px 0}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-grid{gap:32px}.hero-image{max-width:520px;margin:0 auto}.stamp{left:-8px;width:86px;height:86px}.cards{grid-template-columns:1fr;max-width:480px;margin:auto}.card img{height:330px}section{padding:58px 0}.about-copy h2,.contact h2{font-size:2.2rem}}
+    @media(max-width:430px){nav a:not(.pill){display:none}.hero-actions a{width:100%;text-align:center}.brand{font-size:1.08rem}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#inicio" aria-label="chuvisco.arte início"><img src="assets/logo-chuvisco-arte.png" alt="Símbolo da chuvisco.arte"><span>chuvisco.arte</span></a>
+    <nav aria-label="Navegação principal">
+      <a href="#sobre">Nossa arte</a><a href="#colecao">Peças</a><a href="#contato" class="pill">Fale com o artista</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" id="inicio">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Feito à mão • Feito com intenção</div>
+        <h1>Arte que se entrelaça <em>com a natureza.</em></h1>
+        <p>Semijoias artesanais em macramê, pedras e boas energias. Cada peça carrega o tempo das mãos, a beleza dos materiais naturais e a personalidade de quem a escolhe.</p>
+        <div class="hero-actions">
+          <a class="pill" href="https://www.instagram.com/chuvisco.arte/" target="_blank" rel="noopener">Ver no Instagram ↗</a>
+          <a class="outline" href="https://wa.me/5513997195953" target="_blank" rel="noopener">Conversar pelo WhatsApp</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="assets/colar-macrame-pedra-verde.png" alt="Colar artesanal em macramê marrom com pedra natural verde">
+        <div class="stamp">ARTE<br>MANUAL<br>COM ALMA</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <div class="wrap about-grid">
+      <div class="about-photo"><img src="assets/colar-pedra-azul.png" alt="Colar de macramê com pedra azul sobre a mão"></div>
+      <div class="about-copy">
+        <div class="eyebrow">A história por trás dos nós</div>
+        <h2>Peças únicas, criadas fio a fio.</h2>
+        <p>A <strong>chuvisco.arte</strong> é um espaço de expressão artística jovem, onde o macramê encontra as pedras naturais para criar acessórios com identidade própria. O trabalho celebra a paciência do fazer manual, a conexão com a terra e a liberdade de ser.</p>
+        <p>Inspirada pela natureza, pela cultura roots e pela espiritualidade associada a Jah, a marca busca transmitir respeito, simplicidade, criatividade e boas vibrações — sem abrir mão da autenticidade de cada peça.</p>
+        <div class="values"><span>✳ Feito à mão</span><span>✳ Pedras naturais</span><span>✳ Identidade roots</span><span>✳ Arte autoral</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery" id="colecao">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Galeria artesanal</div>
+        <h2>Encontre sua conexão</h2>
+        <p>Alguns exemplos do universo de formas, texturas e cores da chuvisco.arte. Consulte o Instagram para conhecer as peças disponíveis e as novas criações.</p>
+      </div>
+      <div class="cards">
+        <article class="card"><img src="assets/colar-macrame-pedra-verde.png" alt="Peça artesanal com pedra verde e cordão de macramê"><div class="card-copy"><h3>Verde da Terra</h3><p>Pedra em tom verde envolvida em nós artesanais e cordão trançado.</p></div></article>
+        <article class="card"><img src="assets/colecao-pedras-naturais.png" alt="Coleção de pingentes de pedras naturais envolvidas em macramê"><div class="card-copy"><h3>Formas da Natureza</h3><p>Pedras em diferentes cores e formatos: cada uma com sua própria presença.</p></div></article>
+        <article class="card"><img src="assets/colar-pedra-azul.png" alt="Pingente oval azul com detalhes naturais e macramê"><div class="card-copy"><h3>Azul em Movimento</h3><p>Uma peça marcante, com textura, contraste e acabamento feito à mão.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote">
+    <div class="wrap">
+      <blockquote>“Cada nó guarda um pouco de tempo. Cada pedra, um pedaço da natureza. Cada peça, uma forma de expressão.”</blockquote>
+      <p>chuvisco.arte • arte independente e artesanal</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contato">
+    <div class="wrap contact-grid">
+      <div>
+        <div class="eyebrow">Vamos trocar uma ideia?</div>
+        <h2>Encontre sua próxima peça.</h2>
+        <p>Quer consultar valores, encomendar uma criação ou saber quais peças estão disponíveis? Entre em contato diretamente com o artista.</p>
+        <div class="contact-links">
+          <a class="contact-link" href="https://www.instagram.com/chuvisco.arte/" target="_blank" rel="noopener"><b>◎</b><span>Instagram<br><small>@chuvisco.arte</small></span></a>
+          <a class="contact-link" href="https://wa.me/5513997195953" target="_blank" rel="noopener"><b>✆</b><span>WhatsApp / Zap<br><small>(13) 99719-5953</small></span></a>
+          <a class="contact-link" href="https://wa.me/5513997195953?text=Ol%C3%A1%2C%20chuvisco.arte!%20Gostaria%20de%20saber%20sobre%20PIX%20e%20pagamento." target="_blank" rel="noopener"><b>PIX</b><span>Informações para pagamento<br><small>Solicite a chave PIX pelo WhatsApp</small></span></a>
+        </div>
+      </div>
+      <aside class="note">
+        <h3>Uma arte com identidade</h3>
+        <p>O macramê transforma fios em formas. As pedras trazem cores e desenhos únicos. Juntos, esses elementos dão vida a acessórios que celebram o trabalho manual, a cultura roots e a conexão com a natureza.</p>
+        <p><strong>Curtiu uma peça?</strong><br>Envie uma mensagem pelo WhatsApp ou Instagram para consultar disponibilidade, valores e encomendas.</p>
+        <a class="pill" href="https://wa.me/5513997195953?text=Ol%C3%A1%2C%20chuvisco.arte!%20Vim%20pelo%20site." target="_blank" rel="noopener">Quero conhecer as peças ↗</a>
+      </aside>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap footer-row">
+    <div><div class="footer-brand">chuvisco.arte</div><div class="footer-small">Arte artesanal • Macramê • Pedras naturais</div></div>
+    <div class="footer-small">© <span id="year"></span> chuvisco.arte — feito com criatividade e intenção.</div>
+    <a class="social" href="https://www.instagram.com/chuvisco.arte/" target="_blank" rel="noopener">Instagram ↗</a>
+  </div>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
