@@ -1,0 +1,30 @@
+Chuvisco Arte — site
+====================
+
+O que tem neste pacote
+----------------------
+- index.html: o site (visual, imagens e funcionamento embutidos).
+- chuvisco-arte-video-v2-leve.mp4: vídeo curto de divulgação da Chuvisco Arte,
+  exibido na seção "Tá chuviscando arte" do site. Mantenha este arquivo
+  na mesma pasta do index.html para o vídeo funcionar.
+
+Como publicar
+-------------
+1. Descompacte o arquivo ZIP.
+2. Envie o index.html E o chuvisco-arte-video-v2-leve.mp4 para a hospedagem
+   (por exemplo, substituindo os arquivos do repositório/página atual
+   do chuvisco.arte), mantendo os dois na mesma pasta.
+3. Abra o site e confira. Se aparecer a versão antiga, limpe o cache
+   do navegador (Ctrl+F5) ou aguarde alguns minutos.
+
+Sobre o site
+------------
+Feito a partir do perfil do Instagram @chuvisco.arte: artesanato em
+macramê com pedras naturais, fotos reais das peças, vídeo de divulgação
+com narração terminando no contato do Instagram, galeria com filtro
+por tipo de peça, lista das pedras usadas e botões para o Instagram e
+para pedir pelo WhatsApp (13) 99719-5953, contato que consta no site
+do link da bio. O site da bio não divulga e-mail; se houver um e-mail
+do artista, é só incluir na seção de contato.
+
+Feito com carinho pela Muse para o Rodrigo.
